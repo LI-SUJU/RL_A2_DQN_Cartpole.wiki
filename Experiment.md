@@ -13,3 +13,12 @@ python dqn.py --target network
 * run DQN-ER-TN:
 python dqn.py --experience replay
 --target network
+
+# Network Parameters
+Adjusting the neural network’s depth (LAYER COUNT) and width (HIDDEN DIM) critically influences the agent’s learning efficacy and performance.
+
+# Exploration Policy
+
+# Learning Rate
+
+# DQN-ER, DQR-TN, DQR-ER-TN
