@@ -1,3 +1,4 @@
+# Quick Start
 We designed a total of four experiments. The first experiment is to observe the effect of model parameters on DQN performance. We picked the number of hidden layers and the dimension of the hidden layers as the two hyperparameters to be tuned. The second experiment is to compare the
 effects of ϵ-greedy and softmax strategies on the training process of DQN. In addtion to this experiment, we will discuss the tuning of ϵ in detail. The third experiment is to discuss the effect of learning rates on the learning of the model. The fourth one is to compare the performance difference between DQN with DQN-ER1, DQN-TN, DQN-ER-TN.
 
